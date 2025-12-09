@@ -1,0 +1,14 @@
+# Ignorar directorios de compilación
+/target/
+/bin/
+
+# Ignorar archivos de configuración de IDE
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+
+# Ignorar logs y temporales
+*.log
+*.tmp
